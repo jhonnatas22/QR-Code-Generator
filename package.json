@@ -1,0 +1,35 @@
+{
+  "name": "qr-code-generator",
+  "version": "1.0.0",
+  "description": "Sistema web para criar, personalizar, gerenciar e baixar QR Codes",
+  "type": "module",
+  "main": "server/index.js",
+  "engines": {
+    "node": ">=20.6"
+  },
+  "scripts": {
+    "setup": "node scripts/setup.js",
+    "vendor": "node scripts/vendor.js",
+    "postinstall": "node scripts/vendor.js",
+    "start": "node server/index.js",
+    "dev": "node --watch server/index.js",
+    "test": "node --test tests/*.test.js"
+  },
+  "dependencies": {
+    "@fontsource/plus-jakarta-sans": "^5.3.0",
+    "bcryptjs": "^3.0.3",
+    "bootstrap": "^5.3.9",
+    "bootstrap-icons": "^1.13.2",
+    "cookie-parser": "^1.4.7",
+    "dotenv": "^18.0.10",
+    "express": "^5.3.0",
+    "express-rate-limit": "^8.7.5",
+    "helmet": "^8.3.0",
+    "jsonwebtoken": "^9.0.3",
+    "jspdf": "^4.2.1",
+    "jsqr": "^1.4.0",
+    "mysql2": "^3.26.1",
+    "qrcode-generator": "^2.0.4",
+    "svg2pdf.js": "^2.9.0"
+  }
+}

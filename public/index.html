@@ -1,0 +1,36 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Crie, personalize e baixe QR Codes em PNG, SVG e PDF.">
+  <title>QR Code Generator</title>
+  <link rel="icon" href="/img/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="/vendor/bootstrap.min.css">
+  <link rel="stylesheet" href="/vendor/icons/bootstrap-icons.min.css">
+  <link rel="stylesheet" href="/vendor/fonts/400.css">
+  <link rel="stylesheet" href="/vendor/fonts/500.css">
+  <link rel="stylesheet" href="/vendor/fonts/700.css">
+  <link rel="stylesheet" href="/vendor/fonts/800.css">
+  <link rel="stylesheet" href="/css/styles.css">
+</head>
+<body>
+  <header class="topbar">
+    <div class="container topbar-inner">
+      <a class="brand" href="#/"><span class="brand-mark"><i class="bi bi-qr-code"></i></span><span>QR Code Generator</span></a>
+      <nav id="nav-links" aria-label="Principal"></nav>
+      <div id="nav-user"></div>
+    </div>
+  </header>
+  <main id="app"></main>
+  <footer class="footer">QR Code Generator · “QR Code” é marca registrada da DENSO WAVE.</footer>
+  <div id="toasts"></div>
+  <div id="print-area"></div>
+  <noscript><p style="padding:2rem;text-align:center">Ative o JavaScript para usar o sistema.</p></noscript>
+  <script src="/vendor/bootstrap.bundle.min.js" defer></script>
+  <script src="/vendor/jspdf.umd.min.js" defer></script>
+  <script src="/vendor/svg2pdf.umd.min.js" defer></script>
+  <script src="/vendor/jsqr.js" defer></script>
+  <script type="module" src="/js/main.js"></script>
+</body>
+</html>
